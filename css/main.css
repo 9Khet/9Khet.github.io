@@ -1,0 +1,77 @@
+body {
+    font-family: 'Work Sans', sans-serif;
+}
+
+.about {
+    font-size: 18px;
+    font-weight: 300;
+    color: gray;
+    margin-bottom: 24px;
+}
+
+.avatar {
+    max-width: 25%;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 5px 5px 0px 0px black;
+}
+
+.button{
+    background-color: black;
+    color: white;
+    padding: 10px 24px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.contact {
+    margin-bottom: 40px;
+}
+
+.content{
+    max-width: 600px;
+}
+
+.container {
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0.5)), url('https://images.unsplash.com/photo-1605379399642-870262d3d051?q=80&w=2706&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom left;
+    min-height: 100vh;
+    padding: 128px;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 48px;
+    }
+    
+    .avatar {
+        min-width: 50%;
+    }
+}
+
+.contact-icon {
+    margin-right: 8px;
+    width: 16px;
+
+}
+
+.contact-item {
+    margin-bottom: 8px;
+}
+
+.name{
+    font-size: 48px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.job{
+    font-size: 24px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
